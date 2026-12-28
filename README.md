@@ -1,4 +1,4 @@
-# TrueIncident - ML triage of real vs. false support tickets
+# SignalDesk - ML triage of real vs. false support tickets
 
 A machine learning model that separates real application incidents from false ones (questions caused by users not knowing how the application works), so that a support team can handle real incidents first.
 
