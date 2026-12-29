@@ -2,7 +2,7 @@
 
 A machine learning model that separates real application incidents from false ones (questions caused by users not knowing how the application works), so that a support team can handle real incidents first.
 
-The notebook is written in French. This page summarises the project in English.
+The notebook is available in two versions with the same analysis: [English](true_incident_classifier_en.ipynb) and [French](true_incident_classifier_fr.ipynb).
 
 ## Business problem
 
@@ -74,14 +74,17 @@ The model was then retrained with the September tickets and compared with the ol
 
 ```bash
 pip install pandas scikit-learn matplotlib jupyter
-jupyter notebook true_incident_classifier_fr.ipynb
+jupyter notebook true_incident_classifier_en.ipynb
 ```
+
+For the French version, open `true_incident_classifier_fr.ipynb` instead.
 
 ## Files
 
 | File | Content |
 |---|---|
-| `true_incident_classifier_fr.ipynb` | Full analysis |
+| [`true_incident_classifier_en.ipynb`](true_incident_classifier_en.ipynb) | Full analysis, in English |
+| [`true_incident_classifier_fr.ipynb`](true_incident_classifier_fr.ipynb) | Full analysis, in French |
 | `salesforce_support_tickets.csv` | Synthetic dataset |
 | `data_dictionary.md` | Description of the columns |
 
