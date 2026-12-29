@@ -74,14 +74,14 @@ The model was then retrained with the September tickets and compared with the ol
 
 ```bash
 pip install pandas scikit-learn matplotlib jupyter
-jupyter notebook true_incident_classifier.ipynb
+jupyter notebook true_incident_classifier_fr.ipynb
 ```
 
 ## Files
 
 | File | Content |
 |---|---|
-| `true_incident_classifier.ipynb` | Full analysis |
+| `true_incident_classifier_fr.ipynb` | Full analysis |
 | `salesforce_support_tickets.csv` | Synthetic dataset |
 | `data_dictionary.md` | Description of the columns |
 
